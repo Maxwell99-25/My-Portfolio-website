@@ -20,12 +20,12 @@
     //handling the Download-resume button.
     downloadBtn.addEventListener('click',()=>{
      const link=document.createElement("a");
-     link.href='CV_2025120508433653.pdf';
+     link.href='NSOVO HLAVANGWANI-CV.pdf';
      link.download='Nsovo-resume';
      link.click();
     });
 
     //handling the View-resume.
     viewBtn.addEventListener('click',()=>{
-    window.open('CV_2025120508433653.pdf','blank');    
+    window.open('NSOVO HLAVANGWANI-CV.pdf','blank');    
     });
